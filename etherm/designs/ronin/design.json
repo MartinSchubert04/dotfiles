@@ -1,0 +1,611 @@
+{
+  "name": "Ronin",
+  "about": "A ronin in the rain before a temple gate, in ink. A failed command calls the lightning.",
+  "colors": {
+    "bone": "#DCD6C8",
+    "ash": "#8D9298",
+    "slate": "#5C626A",
+    "rule": "#2F343B",
+    "vermilion": "#C8402B",
+    "ember": "#E8793A",
+    "warm": "#F6C27A",
+    "ink1": "#171A1F",
+    "ink2": "#23272E",
+    "ink3": "#363B43",
+    "ink4": "#555B64",
+    "mist": "#8A9096"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          10
+        ],
+        "color": "bone",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          11
+        ],
+        "color": "ash",
+        "text": "{title.user}, masterless, at the gate",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          13
+        ],
+        "color": "rule",
+        "text": "━━━━━━━━━━━━━━━━━━━━━━━{#vermilion}◆{#rule}━━━━━━━━━━━━━━━━━━━━━━━━",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          15
+        ],
+        "color": "vermilion",
+        "text": [
+          "┃",
+          "┃",
+          "┃"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          114,
+          15
+        ],
+        "color": "bone",
+        "italic": true,
+        "text": [
+          "cold rain on the gate —",
+          "the blade has waited longer",
+          "than the storm will last."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          19
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          129,
+          19
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          20
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "host     {#bone}{title.host}",
+          "cpu      {#bone}{cpu.name}",
+          "gpu      {#bone}{gpu.name}",
+          "memory   {#bone}{memory}",
+          "disk     {#bone}{disk}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          26
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          126,
+          26
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          27
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "os       {#bone}{os.name}",
+          "build    {#bone}{kernel.version}",
+          "packages {#bone}{packages.count} scrolls",
+          "shell    {#bone}{shell.name} {shell.version}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          32
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          128,
+          32
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          33
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "uptime   {#bone}{uptime.pretty}",
+          "strikes"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          114,
+          37
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "fall seven times, rise eight.",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          114,
+          38
+        ],
+        "color": "slate",
+        "text": "every failed command calls the lightning",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          10
+        ],
+        "color": "bone",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          11
+        ],
+        "color": "ash",
+        "text": "{title.user}, masterless, at the gate",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          13
+        ],
+        "color": "rule",
+        "text": "━━━━━━━━━━━━━━━━━━━━━━━{#vermilion}◆{#rule}━━━━━━━━━━━━━━━━━━━━━━━━",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          15
+        ],
+        "color": "vermilion",
+        "text": [
+          "┃",
+          "┃",
+          "┃"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          72,
+          15
+        ],
+        "color": "bone",
+        "italic": true,
+        "text": [
+          "cold rain on the gate —",
+          "the blade has waited longer",
+          "than the storm will last."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          19
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          87,
+          19
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          20
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "host     {#bone}{title.host}",
+          "cpu      {#bone}{cpu.name}",
+          "gpu      {#bone}{gpu.name}",
+          "memory   {#bone}{memory}",
+          "disk     {#bone}{disk}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          26
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          84,
+          26
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          27
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "os       {#bone}{os.name}",
+          "build    {#bone}{kernel.version}",
+          "packages {#bone}{packages.count} scrolls",
+          "shell    {#bone}{shell.name} {shell.version}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          32
+        ],
+        "color": "vermilion",
+        "text": "▍",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          86,
+          32
+        ],
+        "color": "rule",
+        "text": "┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          33
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "uptime   {#bone}{uptime.pretty}",
+          "strikes"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          72,
+          37
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "fall seven times, rise eight.",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          72,
+          38
+        ],
+        "color": "slate",
+        "text": "every failed command calls the lightning",
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "ronin.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 8,
+    "params": {
+      "DOT": 2,
+      "INK1": "ink1",
+      "INK2": "ink2",
+      "INK3": "ink3",
+      "INK4": "ink4",
+      "MIST": "mist",
+      "BONE": "bone",
+      "RED": "vermilion",
+      "EMBER": "ember",
+      "WARM": "warm",
+      "ASH": "ash",
+      "SLATE": "slate",
+      "FRAME": [
+        166,
+        216
+      ],
+      "PER_ROW": 24,
+      "COUNT": 130,
+      "FEET": [
+        51.82,
+        211.5
+      ],
+      "TALL_PX": 206.5,
+      "TALL": 0.53,
+      "TOP": [
+        49.5,
+        19.0
+      ]
+    },
+    "images": [
+      "ronin.png",
+      "ronin-normals.png"
+    ]
+  }
+}

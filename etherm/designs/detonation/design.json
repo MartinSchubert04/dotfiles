@@ -1,0 +1,475 @@
+{
+  "name": "Detonation",
+  "about": "A pixel-art mushroom cloud over a test site, born from code. A failed command sets off another shot; it flares with the beat.",
+  "colors": {
+    "flash": "#FFF1CC",
+    "yellow": "#FFD35C",
+    "orange": "#FF8A2B",
+    "red": "#D8432A",
+    "crimson": "#7C1F1B",
+    "ash": "#9C8B7F",
+    "soot": "#4A3B37",
+    "hazard": "#8F6A1F"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          110,
+          2
+        ],
+        "text": "▞▞▞ {#flash}PROVING GROUND 7{#hazard} ▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞",
+        "color": "hazard",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          11
+        ],
+        "text": "{date.weekday}, {date.day-ordinal} of {date.month-name}  {#ash}H-HOUR, LOCAL",
+        "color": "flash",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          12
+        ],
+        "text": "SHOT NO.                DETONATION IN",
+        "color": "ash",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          14
+        ],
+        "text": "■ {#flash}DEVICE{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}01",
+        "color": "orange",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          112,
+          15
+        ],
+        "text": [
+          "{#ash}HOST         {#}{title.host}",
+          "{#ash}CPU          {#}{cpu.name}",
+          "{#ash}GPU          {#}{gpu.name}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          19
+        ],
+        "text": "■ {#flash}STATUS{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}02",
+        "color": "orange",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          112,
+          20
+        ],
+        "text": [
+          "{#ash}MEMORY       {#}{memory}",
+          "{#ash}DISK         {#}{disk}",
+          "{#ash}PACKAGES     {#}{packages.count} installed",
+          "{#ash}UPTIME       {#}{uptime.pretty}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          25
+        ],
+        "text": "■ {#flash}SEISMOGRAPH · STATION 3{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}03",
+        "color": "orange",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          31
+        ],
+        "text": "■ {#flash}FIRE CONTROL{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}04",
+        "color": "orange",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          112,
+          32
+        ],
+        "text": [
+          "{#ash}OS           {#}{os.name}",
+          "{#ash}BUILD        {#}{kernel.version}",
+          "{#ash}SHELL        {#}{shell.name} {shell.version}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          112,
+          36
+        ],
+        "text": [
+          "Nobody drew this. It is all code.",
+          "A failed command sets off another shot."
+        ],
+        "color": "ash",
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          39
+        ],
+        "text": "▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞",
+        "color": "hazard",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          68,
+          2
+        ],
+        "text": "▞▞▞ {#flash}PROVING GROUND 7{#hazard} ▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞",
+        "color": "hazard",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          11
+        ],
+        "text": "{date.weekday}, {date.day-ordinal} of {date.month-name}  {#ash}H-HOUR, LOCAL",
+        "color": "flash",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          12
+        ],
+        "text": "SHOT NO.                DETONATION IN",
+        "color": "ash",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          14
+        ],
+        "text": "■ {#flash}DEVICE{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}01",
+        "color": "orange",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          70,
+          15
+        ],
+        "text": [
+          "{#ash}HOST         {#}{title.host}",
+          "{#ash}CPU          {#}{cpu.name}",
+          "{#ash}GPU          {#}{gpu.name}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          19
+        ],
+        "text": "■ {#flash}STATUS{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}02",
+        "color": "orange",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          70,
+          20
+        ],
+        "text": [
+          "{#ash}MEMORY       {#}{memory}",
+          "{#ash}DISK         {#}{disk}",
+          "{#ash}PACKAGES     {#}{packages.count} installed",
+          "{#ash}UPTIME       {#}{uptime.pretty}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          25
+        ],
+        "text": "■ {#flash}SEISMOGRAPH · STATION 3{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}03",
+        "color": "orange",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          31
+        ],
+        "text": "■ {#flash}FIRE CONTROL{#soot} ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ {#ash}04",
+        "color": "orange",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          70,
+          32
+        ],
+        "text": [
+          "{#ash}OS           {#}{os.name}",
+          "{#ash}BUILD        {#}{kernel.version}",
+          "{#ash}SHELL        {#}{shell.name} {shell.version}"
+        ],
+        "color": "flash",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          70,
+          36
+        ],
+        "text": [
+          "Nobody drew this. It is all code.",
+          "A failed command sets off another shot."
+        ],
+        "color": "ash",
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          39
+        ],
+        "text": "▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞▞",
+        "color": "hazard",
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "detonation.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 136,
+    "params": {
+      "WHITE": "flash",
+      "YELLOW": "yellow",
+      "ORANGE": "orange",
+      "RED": "red",
+      "CRIMSON": "crimson",
+      "ASH": "ash",
+      "SOOT": "soot",
+      "HAZARD": "hazard",
+      "PIX": 4,
+      "PERIOD": 36
+    }
+  }
+}

@@ -10,6 +10,13 @@ Mis configuraciones de Windows. Cada carpeta es una herramienta; la tabla dice d
 | `windows-terminal/` | `settings.json` | `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\` |
 | `wezterm/` | `.wezterm.lua` | `~\.wezterm.lua` (usa el splash de `athanor/`) |
 | `athanor/` | Tema retro opcional (Srcery + IBM VGA + grabados) | Ver [athanor/README.md](athanor/README.md) |
+| `etherm/` | `etherm.json`, `etherm.toml`, `designs/` | `~\.config\etherm\` |
+| `vscode/` | `settings.json`, `keybindings.json` | `%APPDATA%\Code\User\` |
+| `git/` | `.gitconfig` | `~\.gitconfig` (agregar `email` en `[user]`) |
+| `git/` | `ignore` | `~\.config\git\ignore` |
+| `bash/` | `.bashrc` | `~\.bashrc` (Git Bash) |
+| `clang/` | `.clang-format` | `~\.clang-format` |
+| `wsl/` | `.wslconfig` | `~\.wslconfig` |
 
 ## PowerShell
 
@@ -88,10 +95,17 @@ Recomendadas:
 
 ## VS Code
 
-```json
-{
-  "terminal.integrated.fontFamily": "Hack Nerd Font",
-  "terminal.integrated.fontSize": 13,
-  "terminal.integrated.lineHeight": 1.2
-}
+```pwsh
+Copy-Item vscode\settings.json, vscode\keybindings.json $env:APPDATA\Code\User\
 ```
+
+Las rutas de `settings.json` (pwsh, smear cursor, emulador de Android) apuntan a `C:\Users\Martin`.
+
+## Etherm
+
+```pwsh
+New-Item -ItemType Directory -Force ~\.config\etherm
+Copy-Item -Recurse etherm\* ~\.config\etherm\
+```
+
+`designs/` trae los diseños de portada (shader, imágenes y `design.json` de cada uno); el activo se elige en `cover.design`.

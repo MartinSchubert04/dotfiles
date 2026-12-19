@@ -1,0 +1,54 @@
+{
+  "name": "Afterlight",
+  "about": "The terminal keeps the light of what happens in it: the caret leaves a smear, keys throw motes of their own color, new lines arrive warm, results ripple.",
+  "$use": "An overlay for any cover: [cover] overlay = \"afterlight\". Every effect has its own intensity in params (0 turns it off); SHAKE is off by default.",
+  "colors": {
+    "glow": [
+      "accent",
+      "fg"
+    ],
+    "warm": [
+      "ansi:3",
+      "accent"
+    ],
+    "good": [
+      "ansi:3",
+      "ansi:2"
+    ],
+    "bad": [
+      "ansi:1",
+      "red"
+    ]
+  },
+  "overlay": {
+    "shader": "afterlight.hlsl",
+    "fps": 60,
+    "state": 320,
+    "unfocused": "pause",
+    "audio": false,
+    "params": {
+      "GLOW": "glow",
+      "WARM": "warm",
+      "GOOD": "good",
+      "BAD": "bad",
+      "SMEAR": 1,
+      "SMEAR_LEN": 0.13,
+      "TRAIL": 1,
+      "GLIDE": 0.035,
+      "CARET_W": 1,
+      "MOTES": 3,
+      "MOTE_SIZE": 1,
+      "COMBO": 1,
+      "ARRIVE": 1,
+      "ARRIVE_LIFE": 0.5,
+      "RESULT": 1,
+      "SHIMMER_MIN": 0.25,
+      "IDLE": 1,
+      "IDLE_AFTER": 45,
+      "SWEEP_EVERY": 18,
+      "BREATHE": 1,
+      "BEAT": 1,
+      "SHAKE": 0
+    }
+  }
+}

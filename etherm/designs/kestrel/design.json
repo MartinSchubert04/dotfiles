@@ -1,0 +1,30 @@
+{
+ "name": "Kestrel",
+ "about": "A flying sword that lives over the terminal: it hovers in the margin, rides beside what you type, and cuts the line of a command that fails.",
+ "colors": {
+  "glow": [
+   "accent",
+   "#6BB8FF"
+  ],
+  "steel": "#C2CCD8",
+  "brass": "#D1A361",
+  "cord": "#A82626",
+  "hot": "#FFD694"
+ },
+ "overlay": {
+  "shader": "kestrel.hlsl",
+  "fps": 60,
+  "state": 42,
+  "params": {
+   "GLOW": "glow",
+   "STEEL": "steel",
+   "BRASS": "brass",
+   "CORD": "cord",
+   "HOT": "hot",
+   "SIZE": 1.7,
+   "SHEATHE_AFTER": 90,
+   "ESCORT": 1,
+   "CUT": 1
+  }
+ }
+}

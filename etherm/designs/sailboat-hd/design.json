@@ -1,0 +1,348 @@
+{
+  "name": "Sailboat HD",
+  "about": "A schooner running east on a moonlit sea, with her log beside her. The water answers the mouse, the keys and the commands; typing fills her sails. Ship: \"Merchant Schooner\" by gogiart (https://sketchfab.com/3d-models/merchant-schooner-4a5a10c4049e4ed98ce5bcbc831a0ddc), CC BY 4.0, rendered in Blender.",
+  "colors": {
+    "brass": "#D6A85C",
+    "parchment": "#EADDC4",
+    "sea": "#70A8B4",
+    "rope": "#8A7A62",
+    "foam": "#CFE3E8",
+    "signal": "#D4573F",
+    "starboard": "#63C17A",
+    "night": "#7F94C2",
+    "moon": "#F2EBD2"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          110,
+          11
+        ],
+        "color": "parchment",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          12
+        ],
+        "color": "rope",
+        "text": "Bound east, wind abaft the beam, all sails drawing.",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          15
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}Vessel {#rope}······{#} {title.host}",
+          "{#sea}CPU {#rope}·········{#} {cpu.name}",
+          "{#sea}GPU {#rope}·········{#} {gpu.name}",
+          "{#sea}Memory {#rope}······{#} {memory}",
+          "{#sea}Disk {#rope}········{#} {disk}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          22
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}OS {#rope}··········{#} {os.name}",
+          "{#sea}Build {#rope}·······{#} {kernel.version}",
+          "{#sea}Packages {#rope}····{#} {packages.count} casks",
+          "{#sea}Shell {#rope}·······{#} {shell.name} {shell.version}",
+          "{#sea}Processes {#rope}···{#} {processes.count} hands aboard"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          30
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}Captain {#rope}·····{#} {title.user}",
+          "{#sea}At sea {#rope}······{#} {uptime.pretty}",
+          "{#sea}Home port {#rope}···{#} {cwd.name}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          34
+        ],
+        "width": 50,
+        "color": "rope",
+        "text": [
+          "Remarks: typing fills her sails. A command that",
+          "fails brings a squall; one that runs well rings",
+          "the bell."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          68,
+          11
+        ],
+        "color": "parchment",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          12
+        ],
+        "color": "rope",
+        "text": "Bound east, wind abaft the beam, all sails drawing.",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          15
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}Vessel {#rope}······{#} {title.host}",
+          "{#sea}CPU {#rope}·········{#} {cpu.name}",
+          "{#sea}GPU {#rope}·········{#} {gpu.name}",
+          "{#sea}Memory {#rope}······{#} {memory}",
+          "{#sea}Disk {#rope}········{#} {disk}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          22
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}OS {#rope}··········{#} {os.name}",
+          "{#sea}Build {#rope}·······{#} {kernel.version}",
+          "{#sea}Packages {#rope}····{#} {packages.count} casks",
+          "{#sea}Shell {#rope}·······{#} {shell.name} {shell.version}",
+          "{#sea}Processes {#rope}···{#} {processes.count} hands aboard"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          30
+        ],
+        "width": 50,
+        "color": "parchment",
+        "text": [
+          "{#sea}Captain {#rope}·····{#} {title.user}",
+          "{#sea}At sea {#rope}······{#} {uptime.pretty}",
+          "{#sea}Home port {#rope}···{#} {cwd.name}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          34
+        ],
+        "width": 50,
+        "color": "rope",
+        "text": [
+          "Remarks: typing fills her sails. A command that",
+          "fails brings a squall; one that runs well rings",
+          "the bell."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "sailboat-hd.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 14368,
+    "params": {
+      "DOT": 2,
+      "LOOP": 24,
+      "SEA_": 1,
+      "BRASS": "brass",
+      "PARCHMENT": "parchment",
+      "SEA": "sea",
+      "ROPE": "rope",
+      "FOAM": "foam",
+      "SIGNAL": "signal",
+      "STARBOARD": "starboard",
+      "NIGHT": "night",
+      "MOON": "moon",
+      "RIPPLE": 1
+    },
+    "images": [
+      "boat.png",
+      "boat-n.png",
+      "boat-s.png"
+    ]
+  }
+}

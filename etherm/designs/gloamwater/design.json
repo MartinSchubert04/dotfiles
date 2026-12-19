@@ -1,0 +1,17 @@
+{
+  "name": "Gloamwater",
+  "about": "A night sea behind the text: a shoal of lanternlings, slow veils and plankton that lights where you stir it. Keeps the PC's hours.",
+  "$use": "With any cover: [cover] overlay = \"gloamwater\". Params: INTENSITY 0..2, LUMENS, VEILS, SHAFTS, AUDIO_PULSE, SLEEP_AFTER, and the colors LUMEN, LUMEN_DAY, LANTERN, VEIL, MOTE, EMBER, BLOOM, DUSK.",
+  "$layers": "The world runs at 24 fps with the focus; without it the second layer keeps it going at 8 fps.",
+  "overlay": [
+    {
+      "shader": "gloamwater.hlsl",
+      "fps": 24,
+      "state": 1344,
+      "audio": true,
+      "unfocused": "pause",
+      "params": { "INTENSITY": 1 }
+    },
+    { "shader": "keepalive.hlsl", "fps": 8 }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "name": "Skyship",
+  "about": "A galleon with sails of light flies among floating islands over a harbour city at dusk, drawn in dots, with the ship's log beside it. Ship drawn from \"Russian archipelago frigate Svjatoi Nikolai\" by the Finnish Heritage Agency (Museovirasto, Sketchfab, CC BY 4.0).",
+  "colors": {
+    "abyss": "#0E0B1E",
+    "deep": "#1C1840",
+    "violet": "#3A2A63",
+    "plum": "#6E3B71",
+    "rose": "#D9657F",
+    "amber": "#F5A35C",
+    "gold": "#FFD47F",
+    "cream": "#FFF3D6",
+    "teal": "#6FD9CD",
+    "wood": "#8E5735",
+    "woodd": "#4A2A1F",
+    "brass": "#C7A266",
+    "mist": "#9C90BC",
+    "rope": "#665784"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          111,
+          2
+        ],
+        "color": "gold",
+        "text": "{time.h}:{time.minute}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          12
+        ],
+        "color": "cream",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          13
+        ],
+        "color": "mist",
+        "text": "Captain {title.user}, cruising over the city",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          15
+        ],
+        "text": "{#rope}───{#brass}◆ {#gold}SHIP'S LOG {#brass}◆{#rope}─────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          16
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#teal}⎈{#brass}  Vessel     {#cream}{title.host}",
+          "    Shell      {#cream}{shell.name} {shell.version}",
+          "    OS         {#cream}{os.name}",
+          "    Build      {#cream}{kernel.version}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          20
+        ],
+        "color": "rope",
+        "text": "  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          21
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#amber}☼{#brass}  CPU        {#cream}{cpu.name}",
+          "    GPU        {#cream}{gpu.name}",
+          "    Memory     {#cream}{memory}",
+          "    Disk       {#cream}{disk}",
+          "    Packages   {#cream}{packages.count} crates"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          26
+        ],
+        "color": "rope",
+        "text": "  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          27
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#rose}☾{#brass}  Aloft      {#cream}{uptime.pretty}",
+          "    Altitude        {#mist}fathoms",
+          "    Speed           {#mist}knots",
+          "    Heading"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          32
+        ],
+        "text": "{#rope}──────────────────────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          33
+        ],
+        "color": "mist",
+        "text": [
+          "    Trim the sails to the starlight;",
+          "    the harbour keeps a lantern lit for us."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          69,
+          2
+        ],
+        "color": "gold",
+        "text": "{time.h}:{time.minute}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          12
+        ],
+        "color": "cream",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          13
+        ],
+        "color": "mist",
+        "text": "Captain {title.user}, cruising over the city",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          15
+        ],
+        "text": "{#rope}───{#brass}◆ {#gold}SHIP'S LOG {#brass}◆{#rope}─────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          16
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#teal}⎈{#brass}  Vessel     {#cream}{title.host}",
+          "    Shell      {#cream}{shell.name} {shell.version}",
+          "    OS         {#cream}{os.name}",
+          "    Build      {#cream}{kernel.version}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          20
+        ],
+        "color": "rope",
+        "text": "  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          21
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#amber}☼{#brass}  CPU        {#cream}{cpu.name}",
+          "    GPU        {#cream}{gpu.name}",
+          "    Memory     {#cream}{memory}",
+          "    Disk       {#cream}{disk}",
+          "    Packages   {#cream}{packages.count} crates"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          26
+        ],
+        "color": "rope",
+        "text": "  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          27
+        ],
+        "width": 50,
+        "color": "brass",
+        "text": [
+          " {#rose}☾{#brass}  Aloft      {#cream}{uptime.pretty}",
+          "    Altitude        {#mist}fathoms",
+          "    Speed           {#mist}knots",
+          "    Heading"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          32
+        ],
+        "text": "{#rope}──────────────────────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          33
+        ],
+        "color": "mist",
+        "text": [
+          "    Trim the sails to the starlight;",
+          "    the harbour keeps a lantern lit for us."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "skyship.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 4,
+    "params": {
+      "ABYSS": "abyss",
+      "DEEP": "deep",
+      "VIOLET": "violet",
+      "PLUM": "plum",
+      "ROSE": "rose",
+      "AMBER": "amber",
+      "GOLD": "gold",
+      "CREAM": "cream",
+      "TEAL": "teal",
+      "WOOD": "wood",
+      "WOODD": "woodd",
+      "DOT": 2,
+      "FRAME": [
+        317,
+        342
+      ],
+      "COUNT": 9,
+      "PER_ROW": 3,
+      "STERN": [
+        56.0,
+        262.9,
+        10.0,
+        241.0
+      ],
+      "STERN_M": [
+        26.0,
+        251.9
+      ],
+      "KEEL": [
+        86.1,
+        338.0,
+        30.0,
+        310.0
+      ],
+      "KEEL_M": [
+        51.8,
+        325.0
+      ],
+      "BOW": [
+        259.0,
+        203.9,
+        277.0,
+        209.5
+      ],
+      "BOW_M": [
+        270.0,
+        206.0
+      ]
+    },
+    "images": [
+      "ship.png",
+      "ship-aux.png"
+    ]
+  }
+}

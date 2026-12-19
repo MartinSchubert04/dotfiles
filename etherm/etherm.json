@@ -1,0 +1,19 @@
+{
+  "$schema": "./etherm.schema.json",
+  "appearance": {
+    "preset": "ethereon"
+  },
+  "font": {
+    "family": "PxPlus IBM VGA 8x16",
+    "size": 13
+  },
+  "startup": {
+    "load_time": true
+  },
+  "cover": {
+    "preset": "design",
+    "design": "ronin",
+    "gap": 0,
+    "padding_top": 0
+  }
+}

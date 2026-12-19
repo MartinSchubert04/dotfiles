@@ -1,0 +1,469 @@
+{
+  "name": "Event Horizon",
+  "about": "A black hole seen from just above its disk, in cold blue light: the far side bent over the shadow, the photon ring, a light curve of the disk. Failed commands fall in as flares.",
+  "colors": {
+    "ice": "#E6F0FF",
+    "peri": "#9DB7E8",
+    "steel": "#6F86AD",
+    "slate": "#4D5D7C",
+    "rule": "#2B3549",
+    "deep": "#2A3348"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          2
+        ],
+        "type": "big",
+        "color": "ice",
+        "text": "{time.h}:{time.minute}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          12
+        ],
+        "color": "ice",
+        "bold": true,
+        "text": "{date.weekday} · the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          13
+        ],
+        "color": "steel",
+        "text": "Observing for {uptime.pretty}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          15
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ◦ instrument {#rule}──────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          16
+        ],
+        "width": 44,
+        "color": "steel",
+        "text": [
+          "host       {#ice}{title.host}",
+          "processor  {#ice}{cpu.name}",
+          "graphics   {#ice}{gpu.name}",
+          "memory     {#ice}{memory}",
+          "disk       {#ice}{disk}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          22
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ◦ software {#rule}────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          23
+        ],
+        "width": 44,
+        "color": "steel",
+        "text": [
+          "system     {#ice}{os.name}",
+          "build      {#ice}{kernel.version}",
+          "shell      {#ice}{shell.name} {shell.version}",
+          "packages   {#ice}{packages.count} installed"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          28
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ∿ light curve {#rule}─────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          32
+        ],
+        "color": "slate",
+        "italic": true,
+        "text": "The last 16 s. A failed command flares.",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          35
+        ],
+        "color": "peri",
+        "text": "▏",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          35
+        ],
+        "color": "ice",
+        "italic": true,
+        "text": [
+          "Within one and a half radii,",
+          "light itself can only orbit."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          36
+        ],
+        "color": "peri",
+        "text": "▏",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          2
+        ],
+        "type": "big",
+        "color": "ice",
+        "text": "{time.h}:{time.minute}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          12
+        ],
+        "color": "ice",
+        "bold": true,
+        "text": "{date.weekday} · the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          13
+        ],
+        "color": "steel",
+        "text": "Observing for {uptime.pretty}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          15
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ◦ instrument {#rule}──────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          16
+        ],
+        "width": 44,
+        "color": "steel",
+        "text": [
+          "host       {#ice}{title.host}",
+          "processor  {#ice}{cpu.name}",
+          "graphics   {#ice}{gpu.name}",
+          "memory     {#ice}{memory}",
+          "disk       {#ice}{disk}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          22
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ◦ software {#rule}────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          23
+        ],
+        "width": 44,
+        "color": "steel",
+        "text": [
+          "system     {#ice}{os.name}",
+          "build      {#ice}{kernel.version}",
+          "shell      {#ice}{shell.name} {shell.version}",
+          "packages   {#ice}{packages.count} installed"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          28
+        ],
+        "color": "rule",
+        "text": "{#rule}──{#peri} ∿ light curve {#rule}─────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          32
+        ],
+        "color": "slate",
+        "italic": true,
+        "text": "The last 16 s. A failed command flares.",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          35
+        ],
+        "color": "peri",
+        "text": "▏",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          35
+        ],
+        "color": "ice",
+        "italic": true,
+        "text": [
+          "Within one and a half radii,",
+          "light itself can only orbit."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          36
+        ],
+        "color": "peri",
+        "text": "▏",
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "event-horizon.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 69,
+    "params": {
+      "ICE": "ice",
+      "PERI": "peri",
+      "STEEL": "steel",
+      "DEEP": "deep",
+      "SIZE": 0.23,
+      "ELEV": 6.0,
+      "EXPOSURE": 1.0,
+      "STARS": 0.35
+    }
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "name": "Paladin HD",
+  "about": "A paladin in white and gold, rendered, standing on dark water under a crown of fire: he breathes, looks to the sides now and then, and his reflection ripples. Knight: \"VARKHEN // The Obsidian Oathbreaker\" by Atahan3D (Sketchfab, CC BY 4.0), recolored and rigged.",
+  "colors": {
+    "ivory": "#ECE6D8",
+    "gold": "#D9AE5F",
+    "ember": "#E07B39",
+    "ash": "#8C8679",
+    "line": "#3B3731"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          111,
+          2
+        ],
+        "color": "ivory",
+        "text": "{time.h}:{time.minute}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          12
+        ],
+        "color": "ivory",
+        "bold": true,
+        "text": "{#gold}✠ {#ivory}{title.user}{#ash}  ·  the Steadfast",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          13
+        ],
+        "color": "ash",
+        "text": "Knight of the Ember Crown, sworn to {#gold}{title.host}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          14
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "{date.weekday} vigil · the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          16
+        ],
+        "color": "gold",
+        "text": "V I G I L   {#line}────────────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          17
+        ],
+        "color": "ash",
+        "text": "memory",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          121,
+          17
+        ],
+        "value": "memory",
+        "width": 26,
+        "chars": "━─",
+        "color": "ivory",
+        "rest": "line",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          149,
+          17
+        ],
+        "color": "ash",
+        "text": "{memory.percent}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          18
+        ],
+        "color": "ash",
+        "text": "disk",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          121,
+          18
+        ],
+        "value": "disk",
+        "width": 26,
+        "chars": "━─",
+        "color": "ivory",
+        "rest": "line",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          149,
+          18
+        ],
+        "color": "ash",
+        "text": "{disk.percent}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          19
+        ],
+        "color": "ash",
+        "text": "daylight",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          121,
+          19
+        ],
+        "value": "sun",
+        "width": 26,
+        "chars": "━─",
+        "color": "gold",
+        "rest": "line",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          149,
+          19
+        ],
+        "color": "ash",
+        "text": "{athanor.course}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          20
+        ],
+        "color": "ash",
+        "text": "awake     {#ivory}{uptime.pretty}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          22
+        ],
+        "color": "gold",
+        "text": "A R M S   {#line}────────────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          23
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "blade     {#ivory}{cpu.name}",
+          "aegis     {#ivory}{gpu.name}",
+          "plate     {#ivory}{os.name}",
+          "seal      {#ivory}{kernel.version}",
+          "tome      {#ivory}{shell.name} {shell.version}",
+          "satchel   {#ivory}{packages.count} relics",
+          "steed     {#ivory}{host.name}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          31
+        ],
+        "color": "gold",
+        "text": "O A T H   {#line}────────────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          32
+        ],
+        "color": "ivory",
+        "italic": true,
+        "text": [
+          "The dark is long, and the watch is ours.",
+          "Hold the line until the dawn."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          35
+        ],
+        "color": "ash",
+        "text": [
+          "{#gold}·{#ash} a command that holds true lights the crown",
+          "{#ember}·{#ash} one that fails stirs the water"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          38
+        ],
+        "color": "line",
+        "text": "Varkhen by Atahan3D · CC BY 4.0",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          69,
+          2
+        ],
+        "color": "ivory",
+        "text": "{time.h}:{time.minute}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          12
+        ],
+        "color": "ivory",
+        "bold": true,
+        "text": "{#gold}✠ {#ivory}{title.user}{#ash}  ·  the Steadfast",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          13
+        ],
+        "color": "ash",
+        "text": "Knight of the Ember Crown, sworn to {#gold}{title.host}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          14
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "{date.weekday} vigil · the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          16
+        ],
+        "color": "gold",
+        "text": "V I G I L   {#line}────────────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          17
+        ],
+        "color": "ash",
+        "text": "memory",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          79,
+          17
+        ],
+        "value": "memory",
+        "width": 26,
+        "chars": "━─",
+        "color": "ivory",
+        "rest": "line",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          107,
+          17
+        ],
+        "color": "ash",
+        "text": "{memory.percent}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          18
+        ],
+        "color": "ash",
+        "text": "disk",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          79,
+          18
+        ],
+        "value": "disk",
+        "width": 26,
+        "chars": "━─",
+        "color": "ivory",
+        "rest": "line",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          107,
+          18
+        ],
+        "color": "ash",
+        "text": "{disk.percent}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          19
+        ],
+        "color": "ash",
+        "text": "daylight",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          79,
+          19
+        ],
+        "value": "sun",
+        "width": 26,
+        "chars": "━─",
+        "color": "gold",
+        "rest": "line",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          107,
+          19
+        ],
+        "color": "ash",
+        "text": "{athanor.course}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          20
+        ],
+        "color": "ash",
+        "text": "awake     {#ivory}{uptime.pretty}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          22
+        ],
+        "color": "gold",
+        "text": "A R M S   {#line}────────────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          23
+        ],
+        "width": 46,
+        "color": "ash",
+        "text": [
+          "blade     {#ivory}{cpu.name}",
+          "aegis     {#ivory}{gpu.name}",
+          "plate     {#ivory}{os.name}",
+          "seal      {#ivory}{kernel.version}",
+          "tome      {#ivory}{shell.name} {shell.version}",
+          "satchel   {#ivory}{packages.count} relics",
+          "steed     {#ivory}{host.name}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          31
+        ],
+        "color": "gold",
+        "text": "O A T H   {#line}────────────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          32
+        ],
+        "color": "ivory",
+        "italic": true,
+        "text": [
+          "The dark is long, and the watch is ours.",
+          "Hold the line until the dawn."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          35
+        ],
+        "color": "ash",
+        "text": [
+          "{#gold}·{#ash} a command that holds true lights the crown",
+          "{#ember}·{#ash} one that fails stirs the water"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          38
+        ],
+        "color": "line",
+        "text": "Varkhen by Atahan3D · CC BY 4.0",
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "paladin-hd.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 16,
+    "images": [
+      "knight.png"
+    ],
+    "params": {
+      "IVORY": "ivory",
+      "GOLD": "gold",
+      "FRAME": [
+        184,
+        365
+      ],
+      "PER_ROW": 22,
+      "COUNT": 224,
+      "IDLE": 192,
+      "LOOK_N": 16,
+      "FEET": [
+        88.46,
+        332.82
+      ],
+      "PPU": 172.028,
+      "HEAD_ROW": 4015,
+      "FPS_ANIM": 12
+    }
+  }
+}

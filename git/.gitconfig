@@ -1,0 +1,17 @@
+[user]
+	name = MartinSchubert04
+[alias]
+	cleanup = !git fetch -p && git branch -vv | grep \"gone]\" | awk \"{print \\$1}\" | xargs -r git branch -D
+[core]
+	autocrlf = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[credential "https://github.com"]
+	helper = 
+	helper = !'C:\\Program Files\\GitHub CLI\\gh.exe' auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !'C:\\Program Files\\GitHub CLI\\gh.exe' auth git-credential

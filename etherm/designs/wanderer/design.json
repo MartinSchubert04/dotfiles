@@ -1,0 +1,476 @@
+{
+  "name": "The Wanderer",
+  "about": "A hooded rider on a pale horse waits in an old forest at the golden hour, in shafts of light. Pixel art that never stops moving.",
+  "colors": {
+    "parch": "#F2E2C0",
+    "gold": "#E9B25A",
+    "ember": "#D9703F",
+    "moss": "#A6AE66",
+    "bark": "#6A4E44",
+    "haze": "#D69A74",
+    "dusk": "#A08294",
+    "deep": "#3A1E20"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          8
+        ],
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "color": "parch",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          9
+        ],
+        "text": "The light is going gold; the road runs west.",
+        "color": "haze",
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          11
+        ],
+        "text": "{#bark}════════════════╡ {#ember}♣ {#moss}The Gear {#ember}♣{#bark} ╞══════════════════",
+        "color": "parch",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          12
+        ],
+        "text": [
+          "{#ember}►{#gold} CPU          {#parch}{cpu.name}",
+          "{#ember}►{#gold} GPU          {#parch}{gpu.name}",
+          "{#ember}►{#gold} Memory       {#parch}{memory}",
+          "{#ember}►{#gold} Disk         {#parch}{disk}",
+          "{#ember}►{#gold} Display      {#parch}{display}"
+        ],
+        "color": "parch",
+        "width": 49,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          18
+        ],
+        "text": "{#bark}═══════════════╡ {#ember}⌂ {#moss}Of the Realm {#ember}⌂{#bark} ╞═══════════════",
+        "color": "parch",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          19
+        ],
+        "text": [
+          "{#ember}►{#gold} OS           {#parch}{os.name}",
+          "{#ember}►{#gold} Host         {#parch}{title.host}",
+          "{#ember}►{#gold} Shell        {#parch}{shell.name} {shell.version}",
+          "{#ember}►{#gold} Packages     {#parch}{packages.count} carried"
+        ],
+        "color": "parch",
+        "width": 49,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          24
+        ],
+        "text": "{#bark}═══════════════╡ {#ember}☼ {#moss}The Journey {#ember}☼{#bark} ╞════════════════",
+        "color": "parch",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          25
+        ],
+        "text": [
+          "{#ember}►{#gold} On the road  {#parch}{uptime}",
+          "{#ember}►{#gold} Processes    {#parch}{processes.count} fellow travellers",
+          "{#ember}►{#gold} Traveller    {#parch}{title.user}"
+        ],
+        "color": "parch",
+        "width": 49,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          29
+        ],
+        "text": "{#ember}►{#gold} Sun's road   {#parch}",
+        "color": "parch",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          32
+        ],
+        "text": "{#bark}────────────────── {#ember}♦{#bark} ─────────────────────────────",
+        "color": "parch",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          33
+        ],
+        "text": "Ride while the light holds, wanderer;",
+        "color": "dusk",
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          34
+        ],
+        "text": "the dark is patient, and so is the road.",
+        "color": "dusk",
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          8
+        ],
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "color": "parch",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          9
+        ],
+        "text": "The light is going gold; the road runs west.",
+        "color": "haze",
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          11
+        ],
+        "text": "{#bark}════════════════╡ {#ember}♣ {#moss}The Gear {#ember}♣{#bark} ╞══════════════════",
+        "color": "parch",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          12
+        ],
+        "text": [
+          "{#ember}►{#gold} CPU          {#parch}{cpu.name}",
+          "{#ember}►{#gold} GPU          {#parch}{gpu.name}",
+          "{#ember}►{#gold} Memory       {#parch}{memory}",
+          "{#ember}►{#gold} Disk         {#parch}{disk}",
+          "{#ember}►{#gold} Display      {#parch}{display}"
+        ],
+        "color": "parch",
+        "width": 49,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          18
+        ],
+        "text": "{#bark}═══════════════╡ {#ember}⌂ {#moss}Of the Realm {#ember}⌂{#bark} ╞═══════════════",
+        "color": "parch",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          19
+        ],
+        "text": [
+          "{#ember}►{#gold} OS           {#parch}{os.name}",
+          "{#ember}►{#gold} Host         {#parch}{title.host}",
+          "{#ember}►{#gold} Shell        {#parch}{shell.name} {shell.version}",
+          "{#ember}►{#gold} Packages     {#parch}{packages.count} carried"
+        ],
+        "color": "parch",
+        "width": 49,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          24
+        ],
+        "text": "{#bark}═══════════════╡ {#ember}☼ {#moss}The Journey {#ember}☼{#bark} ╞════════════════",
+        "color": "parch",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          25
+        ],
+        "text": [
+          "{#ember}►{#gold} On the road  {#parch}{uptime}",
+          "{#ember}►{#gold} Processes    {#parch}{processes.count} fellow travellers",
+          "{#ember}►{#gold} Traveller    {#parch}{title.user}"
+        ],
+        "color": "parch",
+        "width": 49,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          29
+        ],
+        "text": "{#ember}►{#gold} Sun's road   {#parch}",
+        "color": "parch",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          32
+        ],
+        "text": "{#bark}────────────────── {#ember}♦{#bark} ─────────────────────────────",
+        "color": "parch",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          33
+        ],
+        "text": "Ride while the light holds, wanderer;",
+        "color": "dusk",
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          34
+        ],
+        "text": "the dark is patient, and so is the road.",
+        "color": "dusk",
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "wanderer.hlsl",
+    "images": "rider.png",
+    "audio": true,
+    "fps": 20,
+    "state": 2,
+    "params": {
+      "GOLD": "gold",
+      "EMBER": "ember",
+      "PARCH": "parch",
+      "DEEP": "deep",
+      "DUSK": "dusk",
+      "ROWS_V": 230,
+      "WIND": 1,
+      "LIGHT": 1
+    }
+  }
+}

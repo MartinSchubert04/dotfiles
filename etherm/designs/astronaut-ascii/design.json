@@ -1,0 +1,549 @@
+{
+  "name": "Moonwalker (ASCII)",
+  "about": "An astronaut walks around a moon barely taller than him, drawn with characters, with the sun behind.",
+  "colors": {
+    "suit": "#FF7A1A",
+    "amber": "#FFB347",
+    "white": "#E6EDF2",
+    "label": "#7FB8C6",
+    "dim": "#5A6873",
+    "frame": "#34424D"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          9
+        ],
+        "color": "white",
+        "bold": true,
+        "text": "{date.weekday}, {date.month-name} {date.day-ordinal}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          10
+        ],
+        "color": "label",
+        "text": "{#suit}>>{#label} EVA IN PROGRESS {#frame}::{#label} MISSION DAY {#amber}{age.days}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          110,
+          12
+        ],
+        "size": [
+          50,
+          7
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}SUIT COMPUTER{#frame} ]",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          13
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "CALLSIGN {#frame}... {#white}{title.host}",
+          "CPU {#frame}........ {#white}{cpu.name}",
+          "GPU {#frame}........ {#white}{gpu.name}",
+          "MEMORY {#frame}..... {#white}{memory}",
+          "DISK {#frame}....... {#white}{disk}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          110,
+          20
+        ],
+        "size": [
+          50,
+          6
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}FLIGHT SOFTWARE{#frame} ]",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          21
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "OS {#frame}......... {#white}{os.name}",
+          "BUILD {#frame}...... {#white}{kernel.version}",
+          "PACKAGES {#frame}... {#white}{packages.count} installed",
+          "SHELL {#frame}...... {#white}{shell.name} {shell.version}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          110,
+          27
+        ],
+        "size": [
+          50,
+          6
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}SUIT STATUS{#frame} ]",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          28
+        ],
+        "color": "label",
+        "text": "MEM LOAD {#frame}... {#white}[",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          127,
+          28
+        ],
+        "value": "memory",
+        "width": 26,
+        "chars": "=-",
+        "color": "suit",
+        "rest": "frame",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          153,
+          28
+        ],
+        "color": "white",
+        "text": "]",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          29
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "UPTIME {#frame}..... {#white}{uptime.pretty}"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          30
+        ],
+        "color": "label",
+        "text": "MET {#frame}........ ",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          112,
+          34
+        ],
+        "color": "dim",
+        "text": [
+          "Small world, long walk:",
+          "one lap every ten seconds, and no end in sight."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          9
+        ],
+        "color": "white",
+        "bold": true,
+        "text": "{date.weekday}, {date.month-name} {date.day-ordinal}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          10
+        ],
+        "color": "label",
+        "text": "{#suit}>>{#label} EVA IN PROGRESS {#frame}::{#label} MISSION DAY {#amber}{age.days}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          68,
+          12
+        ],
+        "size": [
+          50,
+          7
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}SUIT COMPUTER{#frame} ]",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          13
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "CALLSIGN {#frame}... {#white}{title.host}",
+          "CPU {#frame}........ {#white}{cpu.name}",
+          "GPU {#frame}........ {#white}{gpu.name}",
+          "MEMORY {#frame}..... {#white}{memory}",
+          "DISK {#frame}....... {#white}{disk}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          68,
+          20
+        ],
+        "size": [
+          50,
+          6
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}FLIGHT SOFTWARE{#frame} ]",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          21
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "OS {#frame}......... {#white}{os.name}",
+          "BUILD {#frame}...... {#white}{kernel.version}",
+          "PACKAGES {#frame}... {#white}{packages.count} installed",
+          "SHELL {#frame}...... {#white}{shell.name} {shell.version}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          68,
+          27
+        ],
+        "size": [
+          50,
+          6
+        ],
+        "style": "ascii",
+        "color": "frame",
+        "title": "[ {#suit}SUIT STATUS{#frame} ]",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          28
+        ],
+        "color": "label",
+        "text": "MEM LOAD {#frame}... {#white}[",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          85,
+          28
+        ],
+        "value": "memory",
+        "width": 26,
+        "chars": "=-",
+        "color": "suit",
+        "rest": "frame",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          28
+        ],
+        "color": "white",
+        "text": "]",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          29
+        ],
+        "width": 46,
+        "color": "label",
+        "text": [
+          "UPTIME {#frame}..... {#white}{uptime.pretty}"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          30
+        ],
+        "color": "label",
+        "text": "MET {#frame}........ ",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          70,
+          34
+        ],
+        "color": "dim",
+        "text": [
+          "Small world, long walk:",
+          "one lap every ten seconds, and no end in sight."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "astronaut.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 23528,
+    "params": {
+      "GLOW_": 1,
+      "SKY": 1,
+      "FIT": 3.65,
+      "LOW": 0.79,
+      "FRAME": [
+        95,
+        222
+      ],
+      "PER_ROW": 43,
+      "COUNT": 32,
+      "FEET": [
+        48.2,
+        212.25
+      ],
+      "PPU": 105.051,
+      "KS": 0.8798
+    },
+    "images": [
+      "astronaut.png",
+      "astronaut-normals.png"
+    ]
+  }
+}

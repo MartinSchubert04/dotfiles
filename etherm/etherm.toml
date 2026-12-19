@@ -1,0 +1,15 @@
+[font]
+family = "PxPlus IBM VGA 8x16"
+size = 13.0
+
+[startup]
+load_time = true
+
+[cover]
+gap = 0
+padding_top = 0
+preset = "design"
+design = "ronin"
+
+[appearance]
+preset = "ethereon"

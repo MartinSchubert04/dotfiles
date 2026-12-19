@@ -1,0 +1,28 @@
+{
+  "name": "Wick",
+  "about": "A little living candle stub that walks on the tops of your text lines, sits on the prompt line a few cells ahead of the cursor while you type, swats at the mouse, cheers with sparks when a long command works and puffs smoke when one fails, and dozes off as an ember when nobody is there. Always behind the text.",
+  "colors": {
+    "wax":   "#EDDDC2",
+    "shade": "#BCA385",
+    "light": "#FFF3DA",
+    "flame": ["athanor:active", "#FBB829"],
+    "core":  "#FFF5C8",
+    "ember": "#E05A2B",
+    "line":  "#2B1F1A"
+  },
+  "overlay": {
+    "shader": "wick.hlsl",
+    "fps": 30,
+    "state": 128,
+    "unfocused": "pause",
+    "$params": "DOT: screen pixels per dot at 96 dpi. SPEED: dots per second. SLEEP_AFTER: seconds with nobody there. GLOW: how much the flame lights the text around it (0 = none)",
+    "params": {
+      "DOT": 2,
+      "SPEED": 22,
+      "SLEEP_AFTER": 75,
+      "GLOW": 1.0,
+      "WAX": "wax", "SHADE": "shade", "LIGHT": "light",
+      "FLAME": "flame", "CORE": "core", "EMBER": "ember", "LINE": "line"
+    }
+  }
+}

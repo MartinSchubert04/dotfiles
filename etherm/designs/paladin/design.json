@@ -1,0 +1,849 @@
+{
+  "name": "Paladin",
+  "about": "A paladin in white and gold made of letters, standing watch under a crown of fire, beside a character sheet of the PC. Knight: \"VARKHEN // The Obsidian Oathbreaker\" by Atahan3D (Sketchfab, CC BY 4.0), recolored and rigged.",
+  "colors": {
+    "gold": "#E9B44C",
+    "amber": "#F0A13A",
+    "ember": "#FF7A1F",
+    "parch": "#EDE3CA",
+    "steel": "#9AA5B4",
+    "azure": "#5B86E0",
+    "green": "#8FB573",
+    "dim": "#7F7668",
+    "rule": "#5C4B36"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          9
+        ],
+        "color": "parch",
+        "text": "{title.user} the Steadfast",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          10
+        ],
+        "color": "steel",
+        "text": "{#steel}Paladin of the Ember Crown, sworn to {#azure}{title.host}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          11
+        ],
+        "color": "amber",
+        "text": "{date.weekday} vigil, the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          13
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛉ {#parch}VITALS {#gold}ᛉ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          14
+        ],
+        "color": "parch",
+        "text": "{#azure}ᛚ {#parch}Memory",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          123,
+          14
+        ],
+        "value": "memory",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "azure",
+        "rest": "rule",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          150,
+          14
+        ],
+        "color": "dim",
+        "text": "{memory.percent}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          15
+        ],
+        "color": "parch",
+        "text": "{#green}ᚢ {#parch}Disk",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          123,
+          15
+        ],
+        "value": "disk",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "green",
+        "rest": "rule",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          150,
+          15
+        ],
+        "color": "dim",
+        "text": "{disk.percent}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          16
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛊ {#parch}Daylight",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          123,
+          16
+        ],
+        "value": "sun",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "gold",
+        "rest": "rule",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          150,
+          16
+        ],
+        "color": "dim",
+        "text": "{athanor.course}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          17
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛃ {#parch}Awake       {#steel}{uptime.pretty}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          19
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛏ {#parch}ARMS & ARMOR {#gold}ᛏ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          20
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛏ{#dim} Blade     {#parch}{cpu.name}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          21
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛉ{#dim} Aegis     {#parch}{gpu.name}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          22
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚢ{#dim} Plate     {#parch}{os.name}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          23
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛞ{#dim} Seal      {#parch}{kernel.version}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          24
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚨ{#dim} Tome      {#parch}{shell.name} {shell.version}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          25
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚠ{#dim} Satchel   {#parch}{packages.count} relics",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          26
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛖ{#dim} Steed     {#parch}{host.name}",
+        "width": 48,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          28
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛒ {#parch}THE OATH {#gold}ᛒ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          29
+        ],
+        "color": "steel",
+        "text": [
+          "{#gold}✦{#steel} Each command that holds true earns renown.",
+          "{#ember}✦{#steel} Each one that fails feeds the crown of fire."
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          113,
+          32
+        ],
+        "color": "dim",
+        "text": [
+          "“The dark is long, and the watch is ours.",
+          " Hold the line until the dawn.”"
+        ],
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          110,
+          35
+        ],
+        "color": "rule",
+        "text": "{#rule}━━━━━━━━━━━━━━━━━━━━━{#gold} ✠ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          9
+        ],
+        "color": "parch",
+        "text": "{title.user} the Steadfast",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          10
+        ],
+        "color": "steel",
+        "text": "{#steel}Paladin of the Ember Crown, sworn to {#azure}{title.host}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          11
+        ],
+        "color": "amber",
+        "text": "{date.weekday} vigil, the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          13
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛉ {#parch}VITALS {#gold}ᛉ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          14
+        ],
+        "color": "parch",
+        "text": "{#azure}ᛚ {#parch}Memory",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          81,
+          14
+        ],
+        "value": "memory",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "azure",
+        "rest": "rule",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          108,
+          14
+        ],
+        "color": "dim",
+        "text": "{memory.percent}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          15
+        ],
+        "color": "parch",
+        "text": "{#green}ᚢ {#parch}Disk",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          81,
+          15
+        ],
+        "value": "disk",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "green",
+        "rest": "rule",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          108,
+          15
+        ],
+        "color": "dim",
+        "text": "{disk.percent}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          16
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛊ {#parch}Daylight",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "bar",
+        "at": [
+          81,
+          16
+        ],
+        "value": "sun",
+        "width": 25,
+        "chars": "▰▱",
+        "color": "gold",
+        "rest": "rule",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          108,
+          16
+        ],
+        "color": "dim",
+        "text": "{athanor.course}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          17
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛃ {#parch}Awake       {#steel}{uptime.pretty}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          19
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛏ {#parch}ARMS & ARMOR {#gold}ᛏ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          20
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛏ{#dim} Blade     {#parch}{cpu.name}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          21
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛉ{#dim} Aegis     {#parch}{gpu.name}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          22
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚢ{#dim} Plate     {#parch}{os.name}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          23
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛞ{#dim} Seal      {#parch}{kernel.version}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          24
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚨ{#dim} Tome      {#parch}{shell.name} {shell.version}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          25
+        ],
+        "color": "parch",
+        "text": "{#gold}ᚠ{#dim} Satchel   {#parch}{packages.count} relics",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          26
+        ],
+        "color": "parch",
+        "text": "{#gold}ᛖ{#dim} Steed     {#parch}{host.name}",
+        "width": 48,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          28
+        ],
+        "color": "rule",
+        "text": "{#rule}━━{#gold} ᛒ {#parch}THE OATH {#gold}ᛒ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#gold}ᛟ",
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          29
+        ],
+        "color": "steel",
+        "text": [
+          "{#gold}✦{#steel} Each command that holds true earns renown.",
+          "{#ember}✦{#steel} Each one that fails feeds the crown of fire."
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          71,
+          32
+        ],
+        "color": "dim",
+        "text": [
+          "“The dark is long, and the watch is ours.",
+          " Hold the line until the dawn.”"
+        ],
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          68,
+          35
+        ],
+        "color": "rule",
+        "text": "{#rule}━━━━━━━━━━━━━━━━━━━━━{#gold} ✠ {#rule}━━━━━━━━━━━━━━━━━━━━━━━━",
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "paladin.hlsl",
+    "audio": true,
+    "fps": 30,
+    "state": 16656,
+    "params": {
+      "GLOW_": 1,
+      "FIRE": 0.75,
+      "FRAME": [
+        95,
+        182
+      ],
+      "PER_ROW": 43,
+      "COUNT": 224,
+      "FEET": [
+        45.57,
+        164.57
+      ],
+      "PPU": 83.836,
+      "KS": 1.2,
+      "FPS_ANIM": 12.0,
+      "HEAD_ROW": 1092,
+      "HALO_UP": 0.26,
+      "AIM": 1.12,
+      "HALO_R": 0.18,
+      "GOLD_LO": 0.3,
+      "CREASE": 0.55,
+      "OCC_LO": 0.45,
+      "SHINE": 40.0,
+      "IDLE": 192.0,
+      "LOOK_N": 16.0
+    },
+    "images": [
+      "knight.png",
+      "knight-normals.png"
+    ]
+  }
+}

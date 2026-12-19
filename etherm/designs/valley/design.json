@@ -1,0 +1,369 @@
+{
+  "name": "Valley",
+  "about": "A floating island in pixel art: a cabin, a water wheel, a river that falls off the edge. It keeps the PC's hours.",
+  "colors": {
+    "parch": "#EADBB8",
+    "moss": "#8DAA5B",
+    "bark": "#6E5442",
+    "shade": "#5A4032",
+    "ember": "#E58A3F",
+    "ink": "#9A8F86",
+    "river": "#7DB8C9",
+    "plum": "#A496BD"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          111,
+          9
+        ],
+        "color": "parch",
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "width": 50,
+        "bold": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          10
+        ],
+        "color": "parch",
+        "text": "{#ink}Kept by {#parch}{title.user}{#ink} at {#parch}{title.host}",
+        "width": 50,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          11
+        ],
+        "color": "plum",
+        "text": "{#parch}{processes.count}{#ink} processes at work in the fields",
+        "width": 50,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          14
+        ],
+        "color": "parch",
+        "text": [
+          "{#moss}CPU {#bark}········ {#}{cpu.name}",
+          "{#moss}GPU {#bark}········ {#}{gpu.name}",
+          "{#moss}Memory {#bark}····· {#}{memory}",
+          "{#moss}Disk {#bark}······· {#}{disk}",
+          "{#moss}On watch {#bark}··· {#}{uptime.pretty}"
+        ],
+        "width": 50,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          21
+        ],
+        "color": "parch",
+        "text": [
+          "{#moss}OS {#bark}········· {#}{os.name}",
+          "{#moss}Build {#bark}······ {#}{kernel.version}",
+          "{#moss}Packages {#bark}··· {#}{packages.count} sown",
+          "{#moss}Shell {#bark}······ {#}{shell.name} {shell.version}",
+          "{#moss}Installed {#bark}·· {#}{age.days} days ago"
+        ],
+        "width": 50,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          28
+        ],
+        "color": "ink",
+        "text": [
+          "A fish leaps for every command that lands,",
+          "a gust shakes the boughs for one that fails,",
+          "and every key you press loosens a leaf."
+        ],
+        "width": 50,
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          31
+        ],
+        "color": "river",
+        "text": "The river turns the wheel; the wheel, the hours.",
+        "width": 50,
+        "italic": true,
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          69,
+          9
+        ],
+        "color": "parch",
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "width": 50,
+        "bold": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          10
+        ],
+        "color": "parch",
+        "text": "{#ink}Kept by {#parch}{title.user}{#ink} at {#parch}{title.host}",
+        "width": 50,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          11
+        ],
+        "color": "plum",
+        "text": "{#parch}{processes.count}{#ink} processes at work in the fields",
+        "width": 50,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          14
+        ],
+        "color": "parch",
+        "text": [
+          "{#moss}CPU {#bark}········ {#}{cpu.name}",
+          "{#moss}GPU {#bark}········ {#}{gpu.name}",
+          "{#moss}Memory {#bark}····· {#}{memory}",
+          "{#moss}Disk {#bark}······· {#}{disk}",
+          "{#moss}On watch {#bark}··· {#}{uptime.pretty}"
+        ],
+        "width": 50,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          21
+        ],
+        "color": "parch",
+        "text": [
+          "{#moss}OS {#bark}········· {#}{os.name}",
+          "{#moss}Build {#bark}······ {#}{kernel.version}",
+          "{#moss}Packages {#bark}··· {#}{packages.count} sown",
+          "{#moss}Shell {#bark}······ {#}{shell.name} {shell.version}",
+          "{#moss}Installed {#bark}·· {#}{age.days} days ago"
+        ],
+        "width": 50,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          28
+        ],
+        "color": "ink",
+        "text": [
+          "A fish leaps for every command that lands,",
+          "a gust shakes the boughs for one that fails,",
+          "and every key you press loosens a leaf."
+        ],
+        "width": 50,
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          31
+        ],
+        "color": "river",
+        "text": "The river turns the wheel; the wheel, the hours.",
+        "width": 50,
+        "italic": true,
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "valley.hlsl",
+    "images": [
+      "scene.png",
+      "behind.png",
+      "depth.png",
+      "palette.png"
+    ],
+    "audio": true,
+    "fps": 20,
+    "state": 16,
+    "params": {
+      "PARCH": "parch",
+      "EMBER": "ember",
+      "BARK": "shade",
+      "DIMC": "ink",
+      "RIVER": "river",
+      "WIND": 1,
+      "BOB": 1,
+      "HOUR": -1
+    }
+  }
+}

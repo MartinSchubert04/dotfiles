@@ -1,0 +1,374 @@
+{
+  "name": "Samurai",
+  "about": "A ronin under a red maple, in letters: the cape waves in the wind, leaves fall and wind lines cross.",
+  "colors": {
+    "bone": "#EDEAE4",
+    "maple": "#E02A1E",
+    "ember": "#7A2219",
+    "ash": "#8C8E94",
+    "gutter": "#4B5263",
+    "straw": "#D8C8A0",
+    "olive": "#9A7A48",
+    "lamp": "#E5A550",
+    "call": "#6CA8E8",
+    "kw": "#E06C75"
+  },
+  "splash": {
+    "min": [
+      120,
+      43
+    ],
+    "cursor": 42,
+    "layers": [
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1a1701}█",
+          "{##1a1702}█",
+          "{##1a1703}█",
+          "{##1a1704}█",
+          "{##1a1705}█",
+          "{##1a1706}█",
+          "{##1a1707}█",
+          "{##1a1708}█",
+          "{##1a1709}█",
+          "{##1a170a}█",
+          "{##1a170b}█",
+          "{##1a170c}█",
+          "{##1a170d}█",
+          "{##1a170e}█",
+          "{##1a170f}█",
+          "{##1a1710}█",
+          "{##1a1711}█",
+          "{##1a1712}█",
+          "{##1a1713}█",
+          "{##1a1714}█",
+          "{##1a1715}█",
+          "{##1a1716}█",
+          "{##1a1717}█",
+          "{##1a1718}█",
+          "{##1a1719}█",
+          "{##1a171a}█",
+          "{##1a171b}█",
+          "{##1a171c}█",
+          "{##1a171d}█",
+          "{##1a171e}█",
+          "{##1a171f}█",
+          "{##1a1720}█",
+          "{##1a1721}█",
+          "{##1a1722}█",
+          "{##1a1723}█",
+          "{##1a1724}█",
+          "{##1a1725}█",
+          "{##1a1726}█",
+          "{##1a1727}█",
+          "{##1a1728}█"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          1,
+          1
+        ],
+        "text": [
+          "{##1b1701}█",
+          "{##1b1702}█",
+          "{##1b1703}█",
+          "{##1b1704}█",
+          "{##1b1705}█",
+          "{##1b1706}█",
+          "{##1b1707}█",
+          "{##1b1708}█",
+          "{##1b1709}█",
+          "{##1b170a}█",
+          "{##1b170b}█",
+          "{##1b170c}█",
+          "{##1b170d}█",
+          "{##1b170e}█",
+          "{##1b170f}█",
+          "{##1b1710}█",
+          "{##1b1711}█",
+          "{##1b1712}█",
+          "{##1b1713}█",
+          "{##1b1714}█",
+          "{##1b1715}█",
+          "{##1b1716}█",
+          "{##1b1717}█",
+          "{##1b1718}█",
+          "{##1b1719}█",
+          "{##1b171a}█",
+          "{##1b171b}█",
+          "{##1b171c}█",
+          "{##1b171d}█",
+          "{##1b171e}█",
+          "{##1b171f}█",
+          "{##1b1720}█",
+          "{##1b1721}█",
+          "{##1b1722}█",
+          "{##1b1723}█",
+          "{##1b1724}█",
+          "{##1b1725}█",
+          "{##1b1726}█",
+          "{##1b1727}█",
+          "{##1b1728}█"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          111,
+          2
+        ],
+        "color": "bone",
+        "text": "{time.h}:{time.minute}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          12
+        ],
+        "color": "bone",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          13
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "a ronin waits under the red maple",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          15
+        ],
+        "color": "bone",
+        "text": "samurai.py",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          145,
+          15
+        ],
+        "color": "lamp",
+        "text": "● running · 30 fps",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          16
+        ],
+        "color": "gutter",
+        "text": "────────────────────────────────────────────────────",
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          17
+        ],
+        "width": 52,
+        "color": "bone",
+        "text": [
+          "{#gutter}119  {#bone}HOST   {#gutter}= {#straw}\"{title.host}\"",
+          "{#gutter}120  {#bone}CPU    {#gutter}= {#straw}\"{cpu.name}\"",
+          "{#gutter}121  {#bone}GPU    {#gutter}= {#straw}\"{gpu.name}\"",
+          "{#gutter}122  {#bone}MEMORY {#gutter}= {#straw}\"{memory}\"",
+          "{#gutter}123  {#bone}DISK   {#gutter}= {#straw}\"{disk}\"",
+          "{#gutter}124  {#bone}OS     {#gutter}= {#straw}\"{os.name}\"",
+          "{#gutter}125  {#bone}SHELL  {#gutter}= {#straw}\"{shell.name} {shell.version}\"",
+          "{#gutter}126  {#bone}UPTIME {#gutter}= {#straw}\"{uptime.pretty}\""
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "at": [
+          111,
+          26
+        ],
+        "width": 52,
+        "color": "gutter",
+        "text": [
+          "127",
+          "128  {#kw}def {#call}wind{#bone}(t):",
+          "129      {#gutter}# the cape answers it, the maple lets go"
+        ],
+        "from": [
+          162,
+          0
+        ]
+      },
+      {
+        "type": "big",
+        "at": [
+          69,
+          2
+        ],
+        "color": "bone",
+        "text": "{time.h}:{time.minute}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          12
+        ],
+        "color": "bone",
+        "bold": true,
+        "text": "{date.weekday}, the {date.day-ordinal} of {date.month-name}",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          13
+        ],
+        "color": "ash",
+        "italic": true,
+        "text": "a ronin waits under the red maple",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          15
+        ],
+        "color": "bone",
+        "text": "samurai.py",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          103,
+          15
+        ],
+        "color": "lamp",
+        "text": "● running · 30 fps",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          16
+        ],
+        "color": "gutter",
+        "text": "────────────────────────────────────────────────────",
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          17
+        ],
+        "width": 52,
+        "color": "bone",
+        "text": [
+          "{#gutter}119  {#bone}HOST   {#gutter}= {#straw}\"{title.host}\"",
+          "{#gutter}120  {#bone}CPU    {#gutter}= {#straw}\"{cpu.name}\"",
+          "{#gutter}121  {#bone}GPU    {#gutter}= {#straw}\"{gpu.name}\"",
+          "{#gutter}122  {#bone}MEMORY {#gutter}= {#straw}\"{memory}\"",
+          "{#gutter}123  {#bone}DISK   {#gutter}= {#straw}\"{disk}\"",
+          "{#gutter}124  {#bone}OS     {#gutter}= {#straw}\"{os.name}\"",
+          "{#gutter}125  {#bone}SHELL  {#gutter}= {#straw}\"{shell.name} {shell.version}\"",
+          "{#gutter}126  {#bone}UPTIME {#gutter}= {#straw}\"{uptime.pretty}\""
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      },
+      {
+        "at": [
+          69,
+          26
+        ],
+        "width": 52,
+        "color": "gutter",
+        "text": [
+          "127",
+          "128  {#kw}def {#call}wind{#bone}(t):",
+          "129      {#gutter}# the cape answers it, the maple lets go"
+        ],
+        "upto": [
+          161,
+          1000
+        ]
+      }
+    ]
+  },
+  "overlay": {
+    "shader": "samurai.hlsl",
+    "images": [
+      "scene.png"
+    ],
+    "fps": 30,
+    "state": 40500,
+    "params": {
+      "ROWS": 77,
+      "GLOW_": 0.3,
+      "BONE": "bone",
+      "RED": "maple",
+      "OLIVE": "olive",
+      "ORANGE": "lamp",
+      "ASH": "ash"
+    }
+  }
+}
