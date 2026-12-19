@@ -1,127 +1,316 @@
 {
-    "$help": "https://aka.ms/terminal-documentation",
-    "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": [],
-    "copyFormatting": "none",
-    "copyOnSelect": false,
-    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
-    "initialCols": 130,
-    "keybindings": 
-    [
-        {
-            "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+c"
-        },
-        {
-            "id": "Terminal.PasteFromClipboard",
-            "keys": "ctrl+v"
-        },
-        {
-            "id": "Terminal.FindText",
-            "keys": "ctrl+shift+f"
-        },
-        {
-            "id": "Terminal.DuplicatePaneAuto",
-            "keys": "alt+shift+d"
-        }
-    ],
-    "newTabMenu": 
-    [
-        {
-            "type": "remainingProfiles"
-        }
-    ],
-    "profiles": 
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "actions": [
     {
-        "defaults": 
-        {
-            "colorScheme": "Dark+",
-            "font": 
-            {
-                "face": "Hack Nerd Font Mono"
-            }
-        },
-        "list": 
-        [
-            {
-                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
-                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-                "hidden": false,
-                "name": "Windows PowerShell"
-            },
-            {
-                "commandline": "%SystemRoot%\\System32\\cmd.exe",
-                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
-                "hidden": false,
-                "name": "S\u00edmbolo del sistema"
-            },
-            {
-                "guid": "{963ff2f7-6aed-5ce3-9d91-90d99571f53a}",
-                "hidden": true,
-                "name": "Ubuntu-24.04",
-                "source": "Windows.Terminal.Wsl"
-            },
-            {
-                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
-                "hidden": false,
-                "name": "Azure Cloud Shell",
-                "source": "Windows.Terminal.Azure"
-            },
-            {
-                "guid": "{68a6ee07-3fa4-5b3c-8368-37e9507b4e5d}",
-                "hidden": false,
-                "name": "Developer Command Prompt for VS 2022",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{61dbd6f2-8469-56c8-98fa-4b8dfc6876ae}",
-                "hidden": false,
-                "name": "Developer PowerShell for VS 2022",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{b3414646-3f75-5a0c-a53c-612c53eef9a6}",
-                "hidden": false,
-                "name": "Ubuntu-24.04",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
-                "hidden": false,
-                "name": "Ubuntu",
-                "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
-            },
-            {
-                "guid": "{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}",
-                "hidden": false,
-                "name": "Ubuntu 22.04.5 LTS",
-                "source": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
-            },
-            {
-                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
-                "hidden": false,
-                "name": "PowerShell",
-                "source": "Windows.Terminal.PowershellCore"
-            },
-            {
-                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
-                "guid": "{86fcae09-24c6-4414-a0f4-90de8749829b}",
-                "hidden": true,
-                "name": "AnifetchWallpaper",
-                "colorScheme": "Campbell",
-                "background": "#000000",
-                "useAcrylic": false,
-                "opacity": 100,
-                "padding": "0",
-                "scrollbarState": "hidden",
-                "font": {
-                    "face": "Consolas",
-                    "size": 22
-                }
-            }
-        ]
+      "command": "toggleFocusMode",
+      "id": "User.ToggleFocusMode"
     },
-    "schemes": [],
-    "themes": [],
-    "useAcrylicInTabRow": true
+    {
+      "command": {
+        "action": "newTab"
+      },
+      "id": "User.NewTab"
+    },
+    {
+      "command": {
+        "action": "closeTab"
+      },
+      "id": "User.CloseTab"
+    },
+    {
+      "command": "restoreLastClosed",
+      "id": "User.RestoreLastClosed"
+    },
+    {
+      "command": {
+        "action": "sendInput",
+        "input": "\u001b\r"
+      },
+      "id": "User.ShiftEnterNewline"
+    }
+  ],
+  "copyFormatting": "none",
+  "copyOnSelect": false,
+  "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+  "keybindings": [
+    {
+      "id": "User.NewTab",
+      "keys": "ctrl+t"
+    },
+    {
+      "id": "Terminal.CopyToClipboard",
+      "keys": "ctrl+c"
+    },
+    {
+      "id": "User.ToggleFocusMode",
+      "keys": "alt+shift+f"
+    },
+    {
+      "id": "Terminal.FindText",
+      "keys": "ctrl+shift+f"
+    },
+    {
+      "id": "Terminal.PasteFromClipboard",
+      "keys": "ctrl+v"
+    },
+    {
+      "id": "Terminal.DuplicatePaneAuto",
+      "keys": "alt+shift+d"
+    },
+    {
+      "id": "User.CloseTab",
+      "keys": "ctrl+w"
+    },
+    {
+      "id": "User.RestoreLastClosed",
+      "keys": "ctrl+shift+t"
+    },
+    {
+      "id": "User.ShiftEnterNewline",
+      "keys": "shift+enter"
+    }
+  ],
+  "newTabMenu": [
+    {
+      "type": "remainingProfiles"
+    }
+  ],
+  "profiles": {
+    "defaults": {
+      "antialiasingMode": "aliased",
+      "colorScheme": "Srcery",
+      "cursorShape": "filledBox",
+      "font": {
+        "face": "PxPlus IBM VGA 8x16, Hack Nerd Font Mono",
+        "size": 12
+      },
+      "opacity": 100,
+      "padding": "8",
+      "useAcrylic": false
+    },
+    "list": [
+      {
+        "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+        "hidden": false,
+        "name": "Windows PowerShell"
+      },
+      {
+        "commandline": "%SystemRoot%\\System32\\cmd.exe",
+        "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+        "hidden": false,
+        "name": "Símbolo del sistema"
+      },
+      {
+        "guid": "{963ff2f7-6aed-5ce3-9d91-90d99571f53a}",
+        "hidden": true,
+        "name": "Ubuntu-24.04",
+        "source": "Windows.Terminal.Wsl"
+      },
+      {
+        "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+        "hidden": false,
+        "name": "Azure Cloud Shell",
+        "source": "Windows.Terminal.Azure"
+      },
+      {
+        "guid": "{68a6ee07-3fa4-5b3c-8368-37e9507b4e5d}",
+        "hidden": false,
+        "name": "Developer Command Prompt for VS 2022",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{61dbd6f2-8469-56c8-98fa-4b8dfc6876ae}",
+        "hidden": false,
+        "name": "Developer PowerShell for VS 2022",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{b3414646-3f75-5a0c-a53c-612c53eef9a6}",
+        "hidden": false,
+        "name": "Ubuntu-24.04",
+        "source": "Microsoft.WSL"
+      },
+      {
+        "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+        "hidden": false,
+        "name": "Ubuntu",
+        "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
+      },
+      {
+        "guid": "{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}",
+        "hidden": false,
+        "name": "Ubuntu 22.04.5 LTS",
+        "source": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
+      },
+      {
+        "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+        "hidden": false,
+        "name": "PowerShell",
+        "source": "Windows.Terminal.PowershellCore"
+      },
+      {
+        "background": "#000000",
+        "colorScheme": "Campbell",
+        "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "font": {
+          "face": "Consolas",
+          "size": 22
+        },
+        "guid": "{86fcae09-24c6-4414-a0f4-90de8749829b}",
+        "hidden": true,
+        "name": "AnifetchWallpaper",
+        "opacity": 100,
+        "padding": "0",
+        "scrollbarState": "hidden",
+        "useAcrylic": false
+      },
+      {
+        "guid": "{5fb123f1-af88-5b5c-8953-d14a8def1978}",
+        "hidden": false,
+        "name": "PowerShell 7",
+        "source": "Windows.Terminal.PowershellCore"
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "background": "#1C0E0C",
+      "black": "#1C0E0C",
+      "blue": "#A0ABBD",
+      "brightBlack": "#A8857A",
+      "brightBlue": "#B8C3D2",
+      "brightCyan": "#A6D0B8",
+      "brightGreen": "#C0BF82",
+      "brightPurple": "#EB9CA5",
+      "brightRed": "#FF7A56",
+      "brightWhite": "#F6E8D4",
+      "brightYellow": "#F2BE6E",
+      "cursorColor": "#E2A24A",
+      "cyan": "#8CB8A0",
+      "foreground": "#ECD9C0",
+      "green": "#ACAA6C",
+      "name": "Cinnabar",
+      "purple": "#DE808C",
+      "red": "#F0643F",
+      "selectionBackground": "#A8857A",
+      "white": "#D8C4AC",
+      "yellow": "#E2A24A"
+    },
+    {
+      "background": "#EDDCA8",
+      "black": "#241A0C",
+      "blue": "#34506A",
+      "brightBlack": "#6A5737",
+      "brightBlue": "#2C4358",
+      "brightCyan": "#26503C",
+      "brightGreen": "#414A14",
+      "brightPurple": "#61303C",
+      "brightRed": "#82291A",
+      "brightWhite": "#241A0C",
+      "brightYellow": "#664105",
+      "cursorColor": "#7A4F06",
+      "cyan": "#2F6048",
+      "foreground": "#241A0C",
+      "green": "#4F5A1C",
+      "name": "Orpiment",
+      "purple": "#763A48",
+      "red": "#9A3522",
+      "selectionBackground": "#6A5737",
+      "white": "#7D6C4C",
+      "yellow": "#7A4F06"
+    },
+    {
+      "background": "#ECE1C6",
+      "black": "#1F1914",
+      "blue": "#3F5570",
+      "brightBlack": "#6E5F4C",
+      "brightBlue": "#33465C",
+      "brightCyan": "#315341",
+      "brightGreen": "#4A5220",
+      "brightPurple": "#64323E",
+      "brightRed": "#7F2A1A",
+      "brightWhite": "#2B241C",
+      "brightYellow": "#6A480C",
+      "cursorColor": "#7C5510",
+      "cyan": "#3E6650",
+      "foreground": "#1F1914",
+      "green": "#5A6328",
+      "name": "Vellum",
+      "purple": "#7A3F4C",
+      "red": "#9A3522",
+      "selectionBackground": "#6E5F4C",
+      "white": "#8D7D65",
+      "yellow": "#7C5510"
+    },
+    {
+      "name": "Umber",
+      "background": "#16120e",
+      "foreground": "#e3d6b8",
+      "cursorColor": "#d49a3a",
+      "selectionBackground": "#8d7d65",
+      "black": "#16120e",
+      "brightBlack": "#8d7d65",
+      "red": "#d25f42",
+      "brightRed": "#dd7357",
+      "green": "#8f9a5a",
+      "brightGreen": "#b0b878",
+      "yellow": "#d49a3a",
+      "brightYellow": "#e8bd6a",
+      "blue": "#7f93a8",
+      "brightBlue": "#a3b3c2",
+      "purple": "#a8707a",
+      "brightPurple": "#c9939a",
+      "cyan": "#7aa08c",
+      "brightCyan": "#9fc0ab",
+      "white": "#cfc1a3",
+      "brightWhite": "#f3ead3"
+    },
+    {
+      "name": "Srcery",
+      "background": "#1C1B19",
+      "foreground": "#FCE8C3",
+      "cursorColor": "#FBB829",
+      "selectionBackground": "#918175",
+      "black": "#1C1B19",
+      "brightBlack": "#918175",
+      "red": "#EF2F27",
+      "brightRed": "#F75341",
+      "green": "#519F50",
+      "brightGreen": "#98BC37",
+      "yellow": "#FBB829",
+      "brightYellow": "#FED06E",
+      "blue": "#2C78BF",
+      "brightBlue": "#68A8E4",
+      "purple": "#E02C6D",
+      "brightPurple": "#FF5C8F",
+      "cyan": "#0AAEB3",
+      "brightCyan": "#2BE4D0",
+      "white": "#BAA67F",
+      "brightWhite": "#FCE8C3"
+    }
+  ],
+  "themes": [
+    {
+      "name": "Athanor",
+      "tab": {
+        "background": "#1C1B19FF",
+        "showCloseButton": "hover",
+        "unfocusedBackground": "#1C1B19FF"
+      },
+      "tabRow": {
+        "background": "#1C1B19FF",
+        "unfocusedBackground": "#1C1B19FF"
+      },
+      "window": {
+        "applicationTheme": "dark",
+        "useMica": false
+      }
+    }
+  ],
+  "theme": "Athanor",
+  "useAcrylicInTabRow": false,
+  "initialCols": 164,
+  "initialRows": 46
 }

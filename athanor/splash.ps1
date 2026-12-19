@@ -13,9 +13,11 @@ $ImgCols = 64; $ImgRows = 40      # parte visible de la imagen: 512x640 px = 64x
 $PanelCol = 71                    # columna donde arranca el panel derecho
 $MinCols = 120; $MinRows = 43
 
-# WezTerm muestra el PNG con el protocolo de iTerm2; Windows Terminal, el .six con Sixel.
+# WezTerm muestra el PNG con el protocolo de iTerm2; Windows Terminal y Ethereon, el .six con Sixel
+# (Ethereon desde 1.1.3 lo escala igual que Windows Terminal). Etherm tambien: al abrir dibuja este
+# mismo splash solo (splash.rs) y este script se usa cuando `theme` lo vuelve a mostrar.
 # Por SSH (Termius y similares) no hay protocolo de imagenes: chafa dibuja el PNG con caracteres.
-$term = if ($env:TERM_PROGRAM -eq 'WezTerm') { 'wezterm' } elseif ($env:WT_SESSION) { 'wt' } elseif ($env:SSH_CONNECTION) { 'ssh' } else { '' }
+$term = if ($env:TERM_PROGRAM -eq 'WezTerm') { 'wezterm' } elseif ($env:WT_SESSION -or $env:TERM_PROGRAM -eq 'Ethereon' -or $env:TERM_PROGRAM -eq 'Ether' -or $env:TERM_PROGRAM -eq 'Etherm') { 'wt' } elseif ($env:SSH_CONNECTION) { 'ssh' } else { '' }
 if (-not $term) { if ($Force) { $term = 'wezterm' } else { return } }
 $size = $Host.UI.RawUI.WindowSize
 # El grabado de chafa se puede achicar: por SSH alcanza con que entre el panel de texto.
@@ -31,13 +33,25 @@ if ($term -eq 'ssh') {
     $PanelCol += $shift
 }
 
-$images = @(Get-ChildItem (Join-Path $PSScriptRoot 'splash') -Filter *.png -ErrorAction SilentlyContinue)
+# Arranque rapido: archivos, registro y fechas van por .NET en vez de cmdlets (Get-ChildItem, Get-Content,
+# Get-Item, Test-Path, Set-Content, Get-Random, New-Object...). Da lo mismo, pero cada cmdlet cuesta ~40 ms
+# la primera vez que se usa en la sesion y el splash corre justo al abrir la terminal.
+# Los PNG sin los ocultos, igual que Get-ChildItem sin -Force.
+$splashDir = [IO.Path]::Combine($PSScriptRoot, 'splash')
+$images = @()
+if ([IO.Directory]::Exists($splashDir)) {
+    $images = @(([IO.DirectoryInfo]$splashDir).GetFiles('*.png').Where({ -not ($_.Attributes -band [IO.FileAttributes]::Hidden) }))
+}
 if ($images.Count -eq 0) { return }
 
 # Paleta activa: la elige `theme` y la guarda en el archivo palette; los colores salen de palettes.json
-$palName = Get-Content (Join-Path $PSScriptRoot 'palette') -ErrorAction SilentlyContinue | Select-Object -First 1
+$palName = $null
+$palFile = [IO.Path]::Combine($PSScriptRoot, 'palette')
+try { if ([IO.File]::Exists($palFile)) { $palName = @([IO.File]::ReadAllLines($palFile))[0] } } catch {}
 if (-not $palName) { $palName = 'srcery' }
-$pal = (Get-Content (Join-Path $PSScriptRoot 'palettes.json') -Raw -ErrorAction SilentlyContinue | ConvertFrom-Json).$palName
+$palJson = $null
+try { $palJson = [IO.File]::ReadAllText([IO.Path]::Combine($PSScriptRoot, 'palettes.json')) } catch {}
+$pal = if ($palJson) { ($palJson | ConvertFrom-Json).$palName }
 if (-not $pal) { return }
 
 $e = [char]27
@@ -46,7 +60,7 @@ function Fg([string]$hex) { "$e[38;2;$((Rgb $hex) -join ';')m" }
 $amber = Fg $pal.active; $cream = Fg $pal.fg; $dim = Fg $pal.dim; $sigil = Fg $pal.sigil
 $rule = Fg $pal.border; $bold = "$e[1m"; $reset = "$e[0m"
 $full = [string][char]0x2588; $upper = [string][char]0x2580; $lower = [string][char]0x2584
-$sb = New-Object System.Text.StringBuilder
+$sb = [System.Text.StringBuilder]::new()
 function At([int]$row, [int]$col, [string]$text) { [void]$sb.Append("$e[$row;${col}H$text$reset") }
 
 # --- Hora planetaria (orden caldeo, la primera hora del dia la rige el planeta del dia) ---
@@ -57,15 +71,15 @@ function Get-SunTimes([datetime]$date) {
     $n = $date.DayOfYear
     $decl = -23.44 * [Math]::Cos(2 * [Math]::PI / 365 * ($n + 10)) * [Math]::PI / 180
     $x = -[Math]::Tan($Lat * [Math]::PI / 180) * [Math]::Tan($decl)
-    $ha = [Math]::Acos([Math]::Max(-1, [Math]::Min(1, $x))) * 180 / [Math]::PI
+    $ha = [Math]::Acos([Math]::Max(-1.0, [Math]::Min(1.0, $x))) * 180 / [Math]::PI
     $b = 2 * [Math]::PI * ($n - 81) / 364
     $eq = 9.87 * [Math]::Sin(2 * $b) - 7.53 * [Math]::Cos($b) - 1.5 * [Math]::Sin($b)
     $noon = 12 - $Lon / 15 - $eq / 60
-    $utc = New-Object datetime $date.Year, $date.Month, $date.Day, 0, 0, 0, ([DateTimeKind]::Utc)
+    $utc = [datetime]::new($date.Year, $date.Month, $date.Day, 0, 0, 0, [DateTimeKind]::Utc)
     @{ Rise = $utc.AddHours($noon - $ha / 15).ToLocalTime(); Set = $utc.AddHours($noon + $ha / 15).ToLocalTime() }
 }
 
-$now = Get-Date
+$now = [datetime]::Now
 $sun = Get-SunTimes $now.Date
 if ($now -lt $sun.Rise) { $sun = Get-SunTimes $now.Date.AddDays(-1) }   # antes del amanecer sigue el dia anterior
 $isDay = $now -lt $sun.Set
@@ -79,7 +93,7 @@ $hourPlanet = $Chaldean[($ruler + $hour) % 7]
 
 # --- Luna ---
 $synodic = 29.530588853
-$newMoon = New-Object datetime 2000, 1, 6, 18, 14, 0, ([DateTimeKind]::Utc)
+$newMoon = [datetime]::new(2000, 1, 6, 18, 14, 0, [DateTimeKind]::Utc)
 $age = ($now.ToUniversalTime() - $newMoon).TotalDays % $synodic
 $phase = if ($age -lt 1 -or $age -gt $synodic - 1) { 'new' }
          elseif ([Math]::Abs($age - $synodic / 2) -lt 1) { 'full' }
@@ -157,7 +171,7 @@ if ($size.Width -ge $SideCol + $SideWidth - 1) {
 
     # Sala estilo MUD: la carpeta donde arranca la sesion, con sus subcarpetas como salidas.
     # La descripcion depende del planeta que rige la hora.
-    $where = if ($PWD.Path -eq $HOME) { Join-Path $HOME 'Desktop' } else { $PWD.Path }
+    $where = if ($PWD.Path -eq $HOME) { [IO.Path]::Combine($HOME, 'Desktop') } else { $PWD.Path }
     $rooms = @{
         Sun     = 'Gold light slants across the workbench.'
         Moon    = 'Silver light pools on the desk.'
@@ -168,11 +182,20 @@ if ($size.Width -ge $SideCol + $SideWidth - 1) {
         Saturn  = 'Lead-grey dust lies on the unsorted stock.'
     }
     $row = 4
-    At $row $SideCol ($amber + '~ ' + (Clip (Split-Path $where -Leaf) ($SideWidth - 4)) + ' ~'); $row++
+    # El nombre de la carpeta, como Split-Path -Leaf (en la raiz de un disco, la ruta entera).
+    $leaf = [IO.Path]::GetFileName($where.TrimEnd('\'))
+    if (-not $leaf) { $leaf = $where }
+    At $row $SideCol ($amber + '~ ' + (Clip $leaf ($SideWidth - 4)) + ' ~'); $row++
     foreach ($l in Wrap ($rooms[$hourPlanet] + ' A terminal hums here.') $SideWidth) { At $row $SideCol ($cream + $l); $row++ }
-    $exits = @(Get-ChildItem $where -Directory -Name -ErrorAction SilentlyContinue | Select-Object -First 4)
+    # Las primeras 4 subcarpetas sin las ocultas, como Get-ChildItem -Directory sin -Force.
+    $exits = [System.Collections.Generic.List[string]]::new()
+    try {
+        foreach ($dir in ([IO.DirectoryInfo]$where).EnumerateDirectories()) {
+            if (-not ($dir.Attributes -band [IO.FileAttributes]::Hidden)) { $exits.Add($dir.Name); if ($exits.Count -eq 4) { break } }
+        }
+    } catch {}
     if ($exits.Count -gt 0) {
-        foreach ($l in @(Wrap ('Obvious exits: ' + ($exits -join ', ')) $SideWidth | Select-Object -First 2)) { At $row $SideCol ($dim + $l); $row++ }
+        foreach ($l in @(Wrap ('Obvious exits: ' + ($exits -join ', ')) $SideWidth)[0..1]) { At $row $SideCol ($dim + $l); $row++ }
     }
 
     # Ficha: los datos del equipo con nombres de hoja de personaje.
@@ -184,8 +207,9 @@ if ($size.Width -ge $SideCol + $SideWidth - 1) {
     $cpu = ([string](Reg 'HARDWARE\DESCRIPTION\System\CentralProcessor\0' 'ProcessorNameString') -replace '\(R\)|\(TM\)|CPU |Processor|\s+@.*$', '' -replace '\s+', ' ').Trim()
     $gpu = [string](Reg 'SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000' 'DriverDesc')
     $pack = 0
-    foreach ($k in 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall', 'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall') {
-        $key = Get-Item $k -ErrorAction SilentlyContinue; if ($key) { $pack += $key.SubKeyCount }
+    $uninstall = 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall'
+    foreach ($k in @([Microsoft.Win32.Registry]::LocalMachine, $uninstall), @([Microsoft.Win32.Registry]::LocalMachine, 'SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall'), @([Microsoft.Win32.Registry]::CurrentUser, $uninstall)) {
+        try { $key = $k[0].OpenSubKey($k[1]); if ($key) { $pack += $key.SubKeyCount; $key.Close() } } catch {}
     }
     $memTotal = 0; $memUsed = 0
     try { $gc = [GC]::GetGCMemoryInfo(); $memTotal = $gc.TotalAvailableMemoryBytes; $memUsed = $gc.MemoryLoadBytes } catch {}
@@ -220,7 +244,7 @@ if ($size.Width -ge $SideCol + $SideWidth - 1) {
     Bar $(if ($isDay) { 'Sol' } else { 'Nox' }) $course $amber ($(if ($isDay) { 'day ' } else { 'night ' }) + (Pct $course))
     $lit = (1 - [Math]::Cos(2 * [Math]::PI * $age / $synodic)) / 2
     Bar 'Luna' $lit $cream ('lit ' + (Pct $lit))
-    $drive = New-Object IO.DriveInfo $env:SystemDrive
+    $drive = [IO.DriveInfo]::new($env:SystemDrive)
     $diskUsed = 1 - $drive.AvailableFreeSpace / $drive.TotalSize
     Bar 'Terra' $diskUsed $green ('disk ' + (Pct $diskUsed))
     if ($memTotal) { Bar 'Aqua' ($memUsed / $memTotal) $verdigris ('mem ' + (Pct ($memUsed / $memTotal))) }
@@ -248,18 +272,20 @@ if ($size.Width -ge $SideCol + $SideWidth - 1) {
 # cuenta y bajo ConPTY eso borraba la ultima celda de la imagen y dejaba un caracter suelto.
 # Aleatorio tipo lista de reproduccion: no repite una imagen hasta haber mostrado todas, y al
 # arrancar una vuelta nueva no empieza por la ultima que se vio.
-$seenFile = Join-Path $PSScriptRoot 'splash-seen.txt'
-$seen = @(Get-Content $seenFile -ErrorAction SilentlyContinue)
-$pool = @($images | Where-Object { $seen -notcontains $_.Name })
+$seenFile = [IO.Path]::Combine($PSScriptRoot, 'splash-seen.txt')
+$seen = @()
+try { if ([IO.File]::Exists($seenFile)) { $seen = @([IO.File]::ReadAllLines($seenFile)) } } catch {}
+$pool = @($images.Where({ $seen -notcontains $_.Name }))
 if ($pool.Count -eq 0) {
-    $last = $seen | Select-Object -Last 1
+    $last = if ($seen.Count) { $seen[-1] }
     $seen = @()
-    $pool = @($images | Where-Object { $_.Name -ne $last })
+    $pool = @($images.Where({ $_.Name -ne $last }))
     if ($pool.Count -eq 0) { $pool = $images }
 }
-$pick = $pool | Get-Random
+$pick = $pool[[Random]::new().Next($pool.Count)]
 $fixed = if ($Image) { $images | Where-Object BaseName -eq $Image | Select-Object -First 1 }
-if ($fixed) { $pick = $fixed } else { Set-Content $seenFile ($seen + $pick.Name) }
+# Con ETHERM_TEST=1 (pruebas automaticas de Etherm) no se avanza la lista.
+if ($fixed) { $pick = $fixed } elseif ($env:ETHERM_TEST -ne '1') { try { [IO.File]::WriteAllLines($seenFile, [string[]]($seen + $pick.Name)) } catch {} }
 
 # El grabado conserva sus tonos: lo oscuro va en plate[0] y lo claro en plate[1]. En una paleta oscura
 # plate[0] es el fondo de la terminal; en una clara lo es plate[1], y el grabado queda como bloque oscuro.
@@ -267,15 +293,15 @@ $ink = $pal.plate[0]; $paper = $pal.plate[1]
 if ($term -eq 'wt') {
     # Cada .six pinta un solo color y deja el otro transparente; aca se le cambia ese color por el de la paleta
     $six = [IO.Path]::ChangeExtension($pick.FullName, $(if ($pal.light) { '.ink.six' } else { '.six' }))
-    if (-not (Test-Path $six)) { return }   # falta correr scripts\make-sixel.ps1
-    $pct = Rgb $(if ($pal.light) { $ink } else { $paper }) | ForEach-Object { [int]($_ / 2.55) }
+    if (-not [IO.File]::Exists($six)) { return }   # falta correr scripts\make-sixel.ps1
+    $pct = @(foreach ($c in (Rgb $(if ($pal.light) { $ink } else { $paper }))) { [int]($c / 2.55) })
     $image = [IO.File]::ReadAllText($six) -replace '#1;2;\d+;\d+;\d+', "#1;2;$($pct -join ';')"
 } else {
     $file = $pick.FullName
     if ($palName -ne 'srcery') {
         # Los PNG traen los dos colores de Srcery; para otra paleta se recolorean una vez y se guardan aparte
-        $file = Join-Path $PSScriptRoot "splash\$palName\$($pick.Name)"
-        if (-not (Test-Path $file) -or (Get-Item $file).LastWriteTime -lt $pick.LastWriteTime) {
+        $file = [IO.Path]::Combine($PSScriptRoot, "splash\$palName\$($pick.Name)")
+        if (-not [IO.File]::Exists($file) -or [IO.File]::GetLastWriteTime($file) -lt $pick.LastWriteTime) {
             Add-Type -AssemblyName System.Drawing
             New-Item -ItemType Directory -Force (Split-Path $file) | Out-Null
             $src = New-Object System.Drawing.Bitmap $pick.FullName
