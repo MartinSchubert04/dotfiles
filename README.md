@@ -109,3 +109,5 @@ Copy-Item -Recurse etherm\* ~\.config\etherm\
 ```
 
 `designs/` trae los diseños de portada (shader, imágenes y `design.json` de cada uno); el activo se elige en `cover.design`.
+
+`campfire` es un cover online: con Etherm 0.23 o más y Settings → Online prendido, muestra a los amigos conectados; si no, una sola persona. Modelos CC0 de [Quaternius](https://quaternius.com) y [Poly Haven](https://polyhaven.com); letras de JetBrains Mono (OFL 1.1).
